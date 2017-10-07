@@ -1,0 +1,1 @@
+In this exercise, logistic regression is implemented and applied to two diﬀerent datasets. 
